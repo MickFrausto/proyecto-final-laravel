@@ -1,4 +1,9 @@
 <x-guest-layout>
+
+<h2 class="text-xl font-semibold text-center mb-6">
+    Inicio de sesión de usuarios
+</h2>
+
     <!-- Session Status -->
     <x-auth-session-status class="mb-4" :status="session('status')" />
 
